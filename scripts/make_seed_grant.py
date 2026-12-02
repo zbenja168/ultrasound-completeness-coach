@@ -65,8 +65,10 @@ def para(text="", bold_lead=None, size=BODY_PT, after=3, italic=False, align=Non
     return p
 
 
-def heading(text):
+def heading(text, new_page=False):
     p = doc.add_paragraph()
+    if new_page:
+        p.paragraph_format.page_break_before = True
     p.paragraph_format.space_before = Pt(6)
     p.paragraph_format.space_after = Pt(3)
     p.paragraph_format.keep_with_next = True
@@ -216,8 +218,7 @@ para("We will meet every two weeks for the six months. My mentor will review the
      bold_lead="Working with my mentor.")
 
 # ---------------------------------------------------------------- F
-doc.add_page_break()
-heading("F. Project Timeline")
+heading("F. Project Timeline", new_page=True)
 para("Project period December 16, 2026 to June 30, 2027. M1 = mid-December to mid-January; M6 = June.", size=10)
 X, _ = "X", ""
 table([
@@ -257,8 +258,7 @@ table([
 ], [1.9, 1.1, 3.5])
 
 # ---------------------------------------------------------------- H
-doc.add_page_break()
-heading("H. Anticipated Compliance Pathway")
+heading("H. Anticipated Compliance Pathway", new_page=True)
 checkbox_line([
     (True, "Human subjects research (Phase 2)"), (True, "Not human subjects research (Phase 1, phantoms only)"),
     (False, "Exempt research"), (False, "Quality improvement"),
@@ -284,8 +284,7 @@ table([
 para("All products will carry the acknowledgment: \"This project was supported by the Alice L. Walton School of Medicine MS2 Student Research Seed Grant Program through Research Education.\"", size=10)
 
 # ---------------------------------------------------------------- J
-doc.add_page_break()
-heading("J. Mentor Approval and Attestation")
+heading("J. Mentor Approval and Attestation", new_page=True)
 para("The faculty mentor should review the application and complete the following attestation. A separate support letter is not required.", size=10, italic=True)
 checkbox_items = [
     "I have reviewed the proposed project and support this student's application.",
@@ -314,8 +313,7 @@ table([
 ], [1.9, 4.6], header=False, bold_first_col=True)
 
 # ---------------------------------------------------------------- K
-doc.add_page_break()
-heading("K. Appendix: Expert Rating Form (data collection tool)")
+heading("K. Appendix: Expert Rating Form (data collection tool)", new_page=True)
 para("One page per cine clip. Raters see the clip code only.", size=10)
 para("Clip code: ________    Rater: ________    Date: ________", size=10)
 para("1. Overall, how completely was the thyroid imaged in this sweep?", bold_lead=None, size=10, keep=True)
