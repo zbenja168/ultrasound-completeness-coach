@@ -29,7 +29,7 @@ Parts costing under 300 dollars beyond the machine tracked the probe to within a
 ## Portal fields
 
 - Research category: Ultrasound (alternatives: Simulation, Education).
-- Authors: Benjamin Zheng and Vahdeta Suljic, co-first authors; Sally Lin and Ashleigh Lacey, shared second authors; Kevin Kunkler, MD; Patrick Brooks, MD, FASCRS (confirm whether he takes the senior position). Affiliation: Alice L. Walton School of Medicine, Bentonville, Arkansas.
+- Authors: Benjamin Zheng and Vahdeta Suljic, co-first authors; Sally Lin and Ashleigh Lacey, shared second authors; Kevin Kunkler, MD; Patrick Brooks, MD, FASCRS, senior (last) author, decided 2026-12-20. Affiliation: Alice L. Walton School of Medicine, Bentonville, Arkansas.
 - Presenting author: to decide between Ben and Vahdeta; the presenter registers for the day they present and completes the SAEM disclosure form.
 - Ethics attestation: bench study on a phantom, no human subjects, no IRB review required.
 - Not previously published or presented at a national meeting.
